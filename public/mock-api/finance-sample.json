@@ -1,0 +1,27 @@
+{
+  "source": "mock-api",
+  "records": [
+    { "record_type": "revenue", "date": "2025-10-31", "entity": "Acme Retail", "document_id": "REV-2025-10", "amount": 118000, "cogs": 52000 },
+    { "record_type": "revenue", "date": "2025-11-30", "entity": "Acme Retail", "document_id": "REV-2025-11", "amount": 124000, "cogs": 54800 },
+    { "record_type": "revenue", "date": "2025-12-31", "entity": "Northstar Labs", "document_id": "REV-2025-12", "amount": 138000, "cogs": 60000 },
+    { "record_type": "revenue", "date": "2026-01-31", "entity": "Northstar Labs", "document_id": "REV-2026-01", "amount": 132000, "cogs": 57800 },
+    { "record_type": "revenue", "date": "2026-02-28", "entity": "Brightside Health", "document_id": "REV-2026-02", "amount": 146000, "cogs": 64000 },
+    { "record_type": "revenue", "date": "2026-03-31", "entity": "Redwood Cloud", "document_id": "REV-2026-03", "amount": 159500, "cogs": 69400 },
+    { "record_type": "revenue", "date": "2026-04-30", "entity": "Atlas Supply", "document_id": "REV-2026-04", "amount": 171000, "cogs": 75100 },
+    { "record_type": "ar_invoice", "date": "2025-12-16", "due_date": "2026-01-15", "entity": "Cedar Analytics", "document_id": "INV-1009", "amount": 8300, "status": "Open" },
+    { "record_type": "ar_invoice", "date": "2026-01-11", "due_date": "2026-02-10", "entity": "Atlas Supply", "document_id": "INV-1017", "amount": 12500, "status": "Open" },
+    { "record_type": "ar_invoice", "date": "2026-02-10", "due_date": "2026-03-12", "entity": "Northstar Labs", "document_id": "INV-1029", "amount": 18750, "status": "Open" },
+    { "record_type": "ar_invoice", "date": "2026-03-18", "due_date": "2026-04-17", "entity": "Redwood Cloud", "document_id": "INV-1038", "amount": 25500, "status": "Open" },
+    { "record_type": "ar_invoice", "date": "2026-04-05", "due_date": "2026-05-05", "entity": "Acme Retail", "document_id": "INV-1040", "amount": 32000, "status": "Paid" },
+    { "record_type": "ar_invoice", "date": "2026-04-22", "due_date": "2026-05-22", "entity": "Brightside Health", "document_id": "INV-1042", "amount": 42000, "status": "Open" },
+    { "record_type": "cash_balance", "date": "2026-02-28", "cash_balance": 548000 },
+    { "record_type": "cash_balance", "date": "2026-03-31", "cash_balance": 532000 },
+    { "record_type": "cash_balance", "date": "2026-04-30", "cash_balance": 506000 },
+    { "record_type": "expense", "date": "2026-04-30", "expense_category": "Payroll", "amount": 87000 },
+    { "record_type": "expense", "date": "2026-04-30", "expense_category": "Software", "amount": 12900 },
+    { "record_type": "expense", "date": "2026-04-30", "expense_category": "Marketing", "amount": 23100 },
+    { "record_type": "deferred_revenue", "date": "2026-02-28", "deferred_revenue": 88000 },
+    { "record_type": "deferred_revenue", "date": "2026-03-31", "deferred_revenue": 90800 },
+    { "record_type": "deferred_revenue", "date": "2026-04-30", "deferred_revenue": 92000 }
+  ]
+}

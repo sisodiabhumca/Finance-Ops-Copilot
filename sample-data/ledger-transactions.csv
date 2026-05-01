@@ -1,0 +1,9 @@
+id,date,description,amount
+L-101,2026-04-01,Acme receipt,42000
+L-102,2026-04-04,Payroll,-82000
+L-103,2026-04-08,AWS hosting,-12400
+L-104,2026-04-07,Bank fee,-45
+L-105,2026-04-12,Redwood receipt,25500
+L-106,2026-04-17,Rent,-14000
+L-107,2026-04-20,Northstar receipt,18750
+L-108,2026-04-24,FX adjustment,-300

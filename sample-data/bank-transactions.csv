@@ -1,0 +1,10 @@
+id,date,description,amount
+B-001,2026-04-01,Customer payment Acme,42000
+B-002,2026-04-03,Payroll,-82000
+B-003,2026-04-07,AWS hosting,-12400
+B-004,2026-04-07,Bank fee,-45
+B-005,2026-04-07,Bank fee,-45
+B-006,2026-04-12,Customer payment Redwood,25500
+B-007,2026-04-16,Office lease,-14000
+B-008,2026-04-20,Customer payment Northstar,19000
+B-009,2026-04-23,Unknown debit,-875

@@ -1,0 +1,43 @@
+record_type,date,period,entity,document_id,due_date,status,amount,cogs,cash_balance,expense_category,deferred_revenue
+revenue,2025-10-31,2025-10,Acme Retail,REV-2025-10,,,118000,52000,,,
+revenue,2025-11-30,2025-11,Acme Retail,REV-2025-11,,,124000,54800,,,
+revenue,2025-12-31,2025-12,Northstar Labs,REV-2025-12,,,138000,60000,,,
+revenue,2026-01-31,2026-01,Northstar Labs,REV-2026-01,,,132000,57800,,,
+revenue,2026-02-28,2026-02,Brightside Health,REV-2026-02,,,146000,64000,,,
+revenue,2026-03-31,2026-03,Redwood Cloud,REV-2026-03,,,159500,69400,,,
+revenue,2026-04-30,2026-04,Atlas Supply,REV-2026-04,,,171000,75100,,,
+ar_invoice,2025-12-16,2025-12,Cedar Analytics,INV-1009,2026-01-15,Open,8300,,,,
+ar_invoice,2026-01-11,2026-01,Atlas Supply,INV-1017,2026-02-10,Open,12500,,,,
+ar_invoice,2026-02-10,2026-02,Northstar Labs,INV-1029,2026-03-12,Open,18750,,,,
+ar_invoice,2026-03-18,2026-03,Redwood Cloud,INV-1038,2026-04-17,Open,25500,,,,
+ar_invoice,2026-04-05,2026-04,Acme Retail,INV-1040,2026-05-05,Paid,32000,,,,
+ar_invoice,2026-04-22,2026-04,Brightside Health,INV-1042,2026-05-22,Open,42000,,,,
+ap_bill,2026-04-06,2026-04,Cloud Depot,BILL-2201,2026-05-06,Open,12400,,,,
+ap_bill,2026-04-18,2026-04,Maven Legal,BILL-2208,2026-05-18,Open,6800,,,,
+ap_bill,2026-04-25,2026-04,OfficeWorks,BILL-2214,2026-05-25,Open,2100,,,,
+cash_balance,2025-10-31,2025-10,,,,,,,620000,,
+cash_balance,2025-11-30,2025-11,,,,,,,598000,,
+cash_balance,2025-12-31,2025-12,,,,,,,612000,,
+cash_balance,2026-01-31,2026-01,,,,,,,575000,,
+cash_balance,2026-02-28,2026-02,,,,,,,548000,,
+cash_balance,2026-03-31,2026-03,,,,,,,532000,,
+cash_balance,2026-04-30,2026-04,,,,,,,506000,,
+expense,2026-01-31,2026-01,,,,,82000,,,Payroll,
+expense,2026-01-31,2026-01,,,,,11800,,,Software,
+expense,2026-01-31,2026-01,,,,,17200,,,Marketing,
+expense,2026-02-28,2026-02,,,,,84000,,,Payroll,
+expense,2026-02-28,2026-02,,,,,12100,,,Software,
+expense,2026-02-28,2026-02,,,,,19000,,,Marketing,
+expense,2026-03-31,2026-03,,,,,85500,,,Payroll,
+expense,2026-03-31,2026-03,,,,,12600,,,Software,
+expense,2026-03-31,2026-03,,,,,20500,,,Marketing,
+expense,2026-04-30,2026-04,,,,,87000,,,Payroll,
+expense,2026-04-30,2026-04,,,,,12900,,,Software,
+expense,2026-04-30,2026-04,,,,,23100,,,Marketing,
+deferred_revenue,2025-10-31,2025-10,,,,,,,,,79000
+deferred_revenue,2025-11-30,2025-11,,,,,,,,,82000
+deferred_revenue,2025-12-31,2025-12,,,,,,,,,86500
+deferred_revenue,2026-01-31,2026-01,,,,,,,,,84200
+deferred_revenue,2026-02-28,2026-02,,,,,,,,,88000
+deferred_revenue,2026-03-31,2026-03,,,,,,,,,90800
+deferred_revenue,2026-04-30,2026-04,,,,,,,,,92000
